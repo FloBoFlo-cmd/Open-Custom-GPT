@@ -9,7 +9,7 @@
     "lint": "next lint"
   },
   "dependencies": {
-    "next": "14.0.3",
+    "next": "15.5.18",
     "openai": "^4.20.0",
     "react": "^18",
     "react-dom": "^18"
